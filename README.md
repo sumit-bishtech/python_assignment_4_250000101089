@@ -4,9 +4,6 @@
 **Programme:** B.Tech  
 
 ## Contents
-
-This repository contains 50 Python programs based on built-in functions, mathematical functions, user-defined functions, variables and modules.
-
 ## Programs List
 
 | Question No. | File Name | Description |
@@ -62,17 +59,4 @@ This repository contains 50 Python programs based on built-in functions, mathema
 | 49 | [Q49.py](Q49.py) | Create a student marks calculation module and use it in another program. |
 | 50 | [Q50.py](Q50.py) | Create a user-defined package containing two modules and import functions from both. |
 
-## How to Run
 
-1. Install Python on your computer.
-2. Download or clone this repository.
-3. Open the folder in VS Code or any Python IDE.
-4. Run any program using:
-
-```bash
-python Q01.py
-```
-
-## Repository Files
-
-This repository contains 50 individual Python programs (`Q01.py` to `Q50.py`) and this README file.
